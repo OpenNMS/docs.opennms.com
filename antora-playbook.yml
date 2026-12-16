@@ -114,7 +114,10 @@ content:
     tags:
       - v*
       - '!v0.*'
-      - '!v1.0.*'
+      - '!v1.0.0'
+      - '!v1.0.1'
+      - '!v1.0.2'
+      - '!v1.0.3'
   - url: https://github.com/OpenNMS/opennms-provisioning-integration-server.git
     start_path: docs
     branches:
