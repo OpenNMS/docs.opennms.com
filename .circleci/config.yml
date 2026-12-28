@@ -43,7 +43,7 @@ jobs:
     steps:
       - add_ssh_keys:
           fingerprints:
-            - "22:19:4a:22:07:4f:c1:0d:f3:fd:47:80:fb:9f:29:04"
+            - "c8:23:89:40:38:00:ec:05:91:ad:34:01:74:e5:b8:95"
       - attach_workspace:
           at: ~/
       - run:
